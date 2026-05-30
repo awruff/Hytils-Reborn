@@ -96,7 +96,7 @@ public class HeightHandler {
     public void initialize() {
         Multithreading.runAsync(() -> {
             try {
-                jsonObject = NetworkUtils.getJsonElement("https://maps.pinkulu.com").getAsJsonObject();
+                jsonObject = NetworkUtils.getJsonElement("https://data.polyfrost.org/hlm").getAsJsonObject();
             } catch (Exception ex) {
                 ex.printStackTrace();
             }
