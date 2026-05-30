@@ -47,7 +47,7 @@ public class LanguageHandler {
 
     private void initialize() {
         fallback.initialize();
-        regex = NetworkUtils.getJsonElement("https://data.woverflow.cc/regex.json").getAsJsonObject();
+        regex = NetworkUtils.getJsonElement("https://data.polyfrost.org/regex.json").getAsJsonObject();
         if (!regex.entrySet().isEmpty()) {
             current = gson.fromJson(regex.getAsJsonObject("en").toString(), LanguageData.class);
         }
